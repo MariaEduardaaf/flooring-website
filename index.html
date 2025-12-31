@@ -1,505 +1,1052 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Premium Flooring Solutions | Professional Installation Services</title>
-    <meta name="description" content="Expert flooring installation services in the United States. Premium hardwood, luxury vinyl, tile, and commercial flooring solutions with professional craftsmanship.">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Open Graph -->
-    <meta property="og:title" content="FloorCraft Pro - Premium Flooring Solutions">
-    <meta property="og:description" content="Expert flooring installation. 20+ years experience. Free quotes!">
-    <meta property="og:image" content="img/hero-showcase.jpg">
-    <meta property="og:type" content="website">
-    <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%232C3E50'/></svg>">
-</head>
-<body>
-    <header class="header">
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="nav-logo">
-                    <h2>FloorCraft Pro</h2>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            Premium Flooring Solutions | Professional Installation Services
+        </title>
+        <meta
+            name="description"
+            content="Expert flooring installation services in the United States. Premium hardwood, luxury vinyl, tile, and commercial flooring solutions with professional craftsmanship."
+        />
+        <!-- Preconnect for performance -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+        <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+        <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="styles.css" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        />
+        <!-- Open Graph -->
+        <meta
+            property="og:title"
+            content="FloorCraft Pro - Premium Flooring Solutions"
+        />
+        <meta
+            property="og:description"
+            content="Expert flooring installation. 20+ years experience. Free quotes!"
+        />
+        <meta property="og:image" content="img/hero-showcase.jpg" />
+        <meta property="og:type" content="website" />
+        <!-- Favicon -->
+        <link
+            rel="icon"
+            href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%232C3E50'/></svg>"
+        />
+        <!-- Canonical -->
+        <link rel="canonical" href="https://floorcraftpro.com/" />
+        <!-- Schema Markup - LocalBusiness -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "LocalBusiness",
+                "name": "FloorCraft Pro",
+                "description": "Expert flooring installation services in the United States. Premium hardwood, luxury vinyl, tile, and commercial flooring solutions with professional craftsmanship.",
+                "url": "https://floorcraftpro.com",
+                "logo": "https://floorcraftpro.com/img/logo.png",
+                "image": "https://floorcraftpro.com/img/hero-showcase.jpg",
+                "telephone": "+1-555-123-5667",
+                "email": "info@floorcraftpro.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressCountry": "US"
+                },
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": "39.8283",
+                    "longitude": "-98.5795"
+                },
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday"
+                    ],
+                    "opens": "07:00",
+                    "closes": "18:00"
+                },
+                "priceRange": "$$",
+                "aggregateRating": {
+                    "@type": "AggregateRating",
+                    "ratingValue": "5",
+                    "reviewCount": "2000"
+                },
+                "sameAs": [
+                    "https://facebook.com/floorcraftpro",
+                    "https://instagram.com/floorcraftpro",
+                    "https://linkedin.com/company/floorcraftpro",
+                    "https://youtube.com/floorcraftpro"
+                ]
+            }
+        </script>
+        <!-- Schema Markup - Services -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Service",
+                "serviceType": "Flooring Installation",
+                "provider": {
+                    "@type": "LocalBusiness",
+                    "name": "FloorCraft Pro"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "United States"
+                },
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Flooring Services",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Hardwood Flooring Installation"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Luxury Vinyl Installation"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Tile & Stone Installation"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Commercial Flooring"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Carpet Installation"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Floor Restoration"
+                            }
+                        }
+                    ]
+                }
+            }
+        </script>
+        <!-- Schema Markup - Reviews -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                "name": "FloorCraft Pro",
+                "review": [
+                    {
+                        "@type": "Review",
+                        "author": {
+                            "@type": "Person",
+                            "name": "Sarah Johnson"
+                        },
+                        "reviewRating": {
+                            "@type": "Rating",
+                            "ratingValue": "5"
+                        },
+                        "reviewBody": "FloorCraft Pro transformed our entire home with beautiful hardwood floors. The craftsmanship is exceptional, and the team was professional throughout the entire process."
+                    },
+                    {
+                        "@type": "Review",
+                        "author": {
+                            "@type": "Person",
+                            "name": "Michael Chen"
+                        },
+                        "reviewRating": {
+                            "@type": "Rating",
+                            "ratingValue": "5"
+                        },
+                        "reviewBody": "We needed commercial flooring for our office renovation. FloorCraft Pro delivered on time, on budget, and exceeded our expectations. Highly recommended!"
+                    },
+                    {
+                        "@type": "Review",
+                        "author": {
+                            "@type": "Person",
+                            "name": "Emily Rodriguez"
+                        },
+                        "reviewRating": {
+                            "@type": "Rating",
+                            "ratingValue": "5"
+                        },
+                        "reviewBody": "The luxury vinyl installation in our kitchen and bathrooms looks amazing. Waterproof, durable, and beautiful - exactly what we needed."
+                    }
+                ]
+            }
+        </script>
+    </head>
+    <body>
+        <!-- Skip to main content link for accessibility -->
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <div class="top-bar-left">
+                    <span><i class="fas fa-clock"></i> Mon-Fri: 7AM-6PM</span>
+                    <span
+                        ><i class="fas fa-map-marker-alt"></i> Serving All 50
+                        States</span
+                    >
                 </div>
-                <ul class="nav-menu">
-                    <li class="nav-item">
-                        <a href="#home" class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#services" class="nav-link">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#portfolio" class="nav-link">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#contact" class="nav-link">Contact</a>
-                    </li>
-                </ul>
-                <div class="nav-toggle">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
+                <div class="top-bar-right">
+                    <a href="tel:+15551235667"
+                        ><i class="fas fa-phone"></i> (555) 123-FLOOR</a
+                    >
+                    <a href="mailto:info@floorcraftpro.com"
+                        ><i class="fas fa-envelope"></i>
+                        info@floorcraftpro.com</a
+                    >
                 </div>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">Premium Flooring Solutions</h1>
-                    <p class="hero-subtitle">Transform your space with expert flooring installation. From luxury hardwood to commercial-grade solutions, we deliver excellence in every project.</p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Get Free Quote</a>
-                        <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img src="img/hero-showcase.jpg" alt="Premium Flooring Showcase - Beautiful hardwood floors in modern living room" class="hero-img">
-                </div>
-            </div>
-            <div class="hero-features">
-                <div class="feature-item">
-                    <i class="fas fa-award"></i>
-                    <span>20+ Years Experience</span>
-                </div>
-                <div class="feature-item">
-                    <i class="fas fa-shield-alt"></i>
-                    <span>Licensed & Insured</span>
-                </div>
-                <div class="feature-item">
-                    <i class="fas fa-star"></i>
-                    <span>5-Star Rated</span>
-                </div>
-            </div>
-        </section>
-
-        <section id="services" class="services">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Our Services</h2>
-                    <p>Comprehensive flooring solutions for residential and commercial properties</p>
-                </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <img src="img/service-hardwood.jpg" alt="Hardwood Flooring Service" class="service-img">
-                        </div>
-                        <h3>Hardwood Flooring</h3>
-                        <p>Premium hardwood installation, refinishing, and restoration. Choose from oak, maple, cherry, and exotic wood species.</p>
-                        <ul class="service-features">
-                            <li>Installation & Refinishing</li>
-                            <li>Species Selection</li>
-                            <li>Custom Staining</li>
-                            <li>Repair & Restoration</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <img src="img/service-vinyl.jpg" alt="Luxury Vinyl Service" class="service-img">
-                        </div>
-                        <h3>Luxury Vinyl</h3>
-                        <p>Waterproof luxury vinyl plank and tile installation. Perfect for high-traffic areas and moisture-prone spaces.</p>
-                        <ul class="service-features">
-                            <li>LVP & LVT Installation</li>
-                            <li>Waterproof Solutions</li>
-                            <li>Click-Lock Systems</li>
-                            <li>Commercial Grade</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <img src="img/service-tile.jpg" alt="Tile & Stone Service" class="service-img">
-                        </div>
-                        <h3>Tile & Stone</h3>
-                        <p>Expert ceramic, porcelain, and natural stone installation for floors, walls, and backsplashes.</p>
-                        <ul class="service-features">
-                            <li>Ceramic & Porcelain</li>
-                            <li>Natural Stone</li>
-                            <li>Custom Patterns</li>
-                            <li>Waterproofing</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <img src="img/service-commercial.jpg" alt="Commercial Flooring Service" class="service-img">
-                        </div>
-                        <h3>Commercial Flooring</h3>
-                        <p>Durable commercial flooring solutions including epoxy, polished concrete, and industrial-grade materials.</p>
-                        <ul class="service-features">
-                            <li>Epoxy Coatings</li>
-                            <li>Polished Concrete</li>
-                            <li>Industrial Materials</li>
-                            <li>Quick Installation</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <img src="img/service-carpet.jpg" alt="Carpet Installation Service" class="service-img">
-                        </div>
-                        <h3>Carpet Installation</h3>
-                        <p>Professional carpet installation with premium padding and precise fitting for maximum comfort and longevity.</p>
-                        <ul class="service-features">
-                            <li>Residential Carpet</li>
-                            <li>Commercial Carpet</li>
-                            <li>Padding Installation</li>
-                            <li>Custom Binding</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <img src="img/service-restoration.jpg" alt="Floor Restoration Service" class="service-img">
-                        </div>
-                        <h3>Floor Restoration</h3>
-                        <p>Comprehensive restoration services to bring old floors back to life with professional techniques and quality materials.</p>
-                        <ul class="service-features">
-                            <li>Sanding & Refinishing</li>
-                            <li>Stain Removal</li>
-                            <li>Board Replacement</li>
-                            <li>Protective Coatings</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="portfolio" class="portfolio">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Our Portfolio</h2>
-                    <p>Showcasing our finest flooring installations across the United States</p>
-                </div>
-                <div class="portfolio-filter">
-                    <button class="filter-btn active" data-filter="all">All Projects</button>
-                    <button class="filter-btn" data-filter="residential">Residential</button>
-                    <button class="filter-btn" data-filter="commercial">Commercial</button>
-                    <button class="filter-btn" data-filter="luxury">Luxury</button>
-                </div>
-                <div class="portfolio-grid">
-                    <div class="portfolio-item" data-category="residential luxury">
-                        <div class="portfolio-image">
-                            <img src="img/portfolio-living-room.jpg" alt="Modern Family Home - Premium oak hardwood with custom staining" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3>Modern Family Home</h3>
-                            <p>Premium oak hardwood with custom staining</p>
-                            <span class="portfolio-tag">Residential</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item" data-category="commercial">
-                        <div class="portfolio-image">
-                            <img src="img/portfolio-office.jpg" alt="Corporate Office - Luxury vinyl plank installation" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3>Corporate Office</h3>
-                            <p>Luxury vinyl plank installation</p>
-                            <span class="portfolio-tag">Commercial</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item" data-category="luxury">
-                        <div class="portfolio-image">
-                            <img src="img/portfolio-penthouse.jpg" alt="Luxury Penthouse - Italian marble with custom inlays" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3>Luxury Penthouse</h3>
-                            <p>Italian marble with custom inlays</p>
-                            <span class="portfolio-tag">Luxury</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item" data-category="residential">
-                        <div class="portfolio-image">
-                            <img src="img/portfolio-kitchen.jpg" alt="Kitchen Renovation - Porcelain tile with heated flooring" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3>Kitchen Renovation</h3>
-                            <p>Porcelain tile with heated flooring</p>
-                            <span class="portfolio-tag">Residential</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item" data-category="commercial">
-                        <div class="portfolio-image">
-                            <img src="img/portfolio-restaurant..jpg" alt="Fine Dining Restaurant - Commercial-grade luxury vinyl" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3>Fine Dining Restaurant</h3>
-                            <p>Commercial-grade luxury vinyl</p>
-                            <span class="portfolio-tag">Commercial</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item" data-category="luxury residential">
-                        <div class="portfolio-image">
-                            <img src="img/portfolio-master-bedroom.jpg" alt="Master Suite - Exotic Brazilian cherry hardwood" class="portfolio-img">
-                        </div>
-                        <div class="portfolio-content">
-                            <h3>Master Suite</h3>
-                            <p>Exotic Brazilian cherry hardwood</p>
-                            <span class="portfolio-tag">Luxury</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="about">
-            <div class="container">
-                <div class="about-content">
-                    <div class="about-text">
-                        <div class="section-header">
-                            <h2>About FloorCraft Pro</h2>
-                            <p>Excellence in flooring installation since 2003</p>
-                        </div>
-                        <div class="about-description">
-                            <p>With over two decades of experience in the flooring industry, FloorCraft Pro has established itself as the premier flooring installation company across the United States. Our commitment to quality craftsmanship and customer satisfaction has made us the trusted choice for homeowners and businesses alike.</p>
-                            <p>We specialize in a comprehensive range of flooring solutions, from luxury hardwood and tile installations to commercial-grade flooring systems. Our team of certified professionals brings expertise, attention to detail, and a passion for transforming spaces through beautiful, durable flooring.</p>
-                        </div>
-                        <div class="about-stats">
-                            <div class="stat-item">
-                                <h3>2000+</h3>
-                                <p>Projects Completed</p>
-                            </div>
-                            <div class="stat-item">
-                                <h3>20+</h3>
-                                <p>Years Experience</p>
-                            </div>
-                            <div class="stat-item">
-                                <h3>50+</h3>
-                                <p>Expert Installers</p>
-                            </div>
-                            <div class="stat-item">
-                                <h3>98%</h3>
-                                <p>Customer Satisfaction</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-image">
-                        <img src="img/team-professional.jpg" alt="Our Professional Team - Expert flooring installers" class="about-img">
-                    </div>
-                </div>
-                <div class="certifications">
-                    <h3>Certifications & Partnerships</h3>
-                    <div class="cert-grid">
-                        <div class="cert-item">
-                            <i class="fas fa-certificate"></i>
-                            <span>NWFA Certified</span>
-                        </div>
-                        <div class="cert-item">
-                            <i class="fas fa-award"></i>
-                            <span>Better Business Bureau A+</span>
-                        </div>
-                        <div class="cert-item">
-                            <i class="fas fa-shield-alt"></i>
-                            <span>Licensed & Insured</span>
-                        </div>
-                        <div class="cert-item">
-                            <i class="fas fa-handshake"></i>
-                            <span>Manufacturer Partnerships</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="testimonials">
-            <div class="container">
-                <div class="section-header">
-                    <h2>What Our Clients Say</h2>
-                    <p>Trusted by thousands of satisfied customers</p>
-                </div>
-                <div class="testimonials-grid">
-                    <div class="testimonial-card">
-                        <div class="testimonial-content">
-                            <div class="stars">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"FloorCraft Pro transformed our entire home with beautiful hardwood floors. The craftsmanship is exceptional, and the team was professional throughout the entire process."</p>
-                            <div class="testimonial-author">
-                                <h4>Sarah Johnson</h4>
-                                <span>Homeowner, California</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-content">
-                            <div class="stars">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"We needed commercial flooring for our office renovation. FloorCraft Pro delivered on time, on budget, and exceeded our expectations. Highly recommended!"</p>
-                            <div class="testimonial-author">
-                                <h4>Michael Chen</h4>
-                                <span>Business Owner, Texas</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-content">
-                            <div class="stars">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"The luxury vinyl installation in our kitchen and bathrooms looks amazing. Waterproof, durable, and beautiful - exactly what we needed."</p>
-                            <div class="testimonial-author">
-                                <h4>Emily Rodriguez</h4>
-                                <span>Homeowner, Florida</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Get Your Free Quote</h2>
-                    <p>Ready to transform your space? Contact us today for a free consultation</p>
-                </div>
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h3>Call Us</h3>
-                                <p>(555) 123-FLOOR</p>
-                                <p>Mon-Fri: 7AM-6PM</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h3>Email Us</h3>
-                                <p>info@floorcraftpro.com</p>
-                                <p>quotes@floorcraftpro.com</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h3>Service Areas</h3>
-                                <p>Nationwide Coverage</p>
-                                <p>Licensed in all 50 states</p>
-                            </div>
-                        </div>
-                    </div>
-                    <form class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="service">Service Needed</label>
-                            <select id="service" name="service" required>
-                                <option value="">Select a service</option>
-                                <option value="hardwood">Hardwood Flooring</option>
-                                <option value="luxury-vinyl">Luxury Vinyl</option>
-                                <option value="tile">Tile & Stone</option>
-                                <option value="commercial">Commercial Flooring</option>
-                                <option value="carpet">Carpet Installation</option>
-                                <option value="restoration">Floor Restoration</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Project Details</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your project..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Get Free Quote</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>FloorCraft Pro</h3>
-                    <p>Premium flooring solutions with exceptional craftsmanship. Transforming spaces across America since 2003.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#services">Hardwood Flooring</a></li>
-                        <li><a href="#services">Luxury Vinyl</a></li>
-                        <li><a href="#services">Tile & Stone</a></li>
-                        <li><a href="#services">Commercial Flooring</a></li>
-                        <li><a href="#services">Carpet Installation</a></li>
-                        <li><a href="#services">Floor Restoration</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#portfolio">Portfolio</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                        <li><a href="#">Careers</a></li>
-                        <li><a href="#">Warranty</a></li>
-                        <li><a href="#">Financing</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact Info</h4>
-                    <div class="footer-contact">
-                        <p><i class="fas fa-phone"></i> (555) 123-FLOOR</p>
-                        <p><i class="fas fa-envelope"></i> info@floorcraftpro.com</p>
-                        <p><i class="fas fa-map-marker-alt"></i> Nationwide Service</p>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 FloorCraft Pro. All rights reserved. | Privacy Policy | Terms of Service</p>
             </div>
         </div>
-    </footer>
+        <header class="header" role="banner">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <div class="nav-container">
+                    <div class="nav-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                    </div>
+                    <ul class="nav-menu" id="nav-menu" role="menubar">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#services" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#portfolio" class="nav-link">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary nav-cta"
+                        >Get Free Quote</a
+                    >
+                    <button
+                        class="theme-toggle"
+                        id="theme-toggle"
+                        aria-label="Toggle dark mode"
+                    >
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <button
+                        class="nav-toggle"
+                        aria-label="Toggle navigation menu"
+                        aria-expanded="false"
+                        aria-controls="nav-menu"
+                    >
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </header>
 
-    <script src="script.js"></script>
-    <!-- WhatsApp Button -->
-    <a href="https://wa.me/15551235667?text=Hi!%20I%20need%20a%20flooring%20quote." class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-    <!-- Back to Top -->
-    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
-    <!-- Lightbox -->
-    <div id="lightbox" class="lightbox">
-        <span class="lightbox-close">&times;</span>
-        <img class="lightbox-img" id="lightbox-img" src="" alt="Portfolio">
-    </div>
-</body>
+        <main id="main-content" role="main">
+            <section id="home" class="hero">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Premium Flooring Solutions</h1>
+                        <p class="hero-subtitle">
+                            Transform your space with expert flooring
+                            installation. From luxury hardwood to
+                            commercial-grade solutions, we deliver excellence in
+                            every project.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary"
+                                >Get Free Quote</a
+                            >
+                            <a href="#portfolio" class="btn btn-secondary"
+                                >View Our Work</a
+                            >
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img
+                            src="img/hero-showcase.jpg"
+                            alt="Premium Flooring Showcase - Beautiful hardwood floors in modern living room"
+                            class="hero-img"
+                        />
+                    </div>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-award"></i>
+                        <span>20+ Years Experience</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Licensed & Insured</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-star"></i>
+                        <span>5-Star Rated</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services" class="services">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Our Services</h2>
+                        <p>
+                            Comprehensive flooring solutions for residential and
+                            commercial properties
+                        </p>
+                    </div>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <img
+                                    src="img/service-hardwood.jpg"
+                                    alt="Hardwood Flooring Service"
+                                    class="service-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <h3>Hardwood Flooring</h3>
+                            <p>
+                                Premium hardwood installation, refinishing, and
+                                restoration. Choose from oak, maple, cherry, and
+                                exotic wood species.
+                            </p>
+                            <ul class="service-features">
+                                <li>Installation & Refinishing</li>
+                                <li>Species Selection</li>
+                                <li>Custom Staining</li>
+                                <li>Repair & Restoration</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <img
+                                    src="img/service-vinyl.jpg"
+                                    alt="Luxury Vinyl Service"
+                                    class="service-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <h3>Luxury Vinyl</h3>
+                            <p>
+                                Waterproof luxury vinyl plank and tile
+                                installation. Perfect for high-traffic areas and
+                                moisture-prone spaces.
+                            </p>
+                            <ul class="service-features">
+                                <li>LVP & LVT Installation</li>
+                                <li>Waterproof Solutions</li>
+                                <li>Click-Lock Systems</li>
+                                <li>Commercial Grade</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <img
+                                    src="img/service-tile.jpg"
+                                    alt="Tile & Stone Service"
+                                    class="service-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <h3>Tile & Stone</h3>
+                            <p>
+                                Expert ceramic, porcelain, and natural stone
+                                installation for floors, walls, and
+                                backsplashes.
+                            </p>
+                            <ul class="service-features">
+                                <li>Ceramic & Porcelain</li>
+                                <li>Natural Stone</li>
+                                <li>Custom Patterns</li>
+                                <li>Waterproofing</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <img
+                                    src="img/service-commercial.jpg"
+                                    alt="Commercial Flooring Service"
+                                    class="service-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <h3>Commercial Flooring</h3>
+                            <p>
+                                Durable commercial flooring solutions including
+                                epoxy, polished concrete, and industrial-grade
+                                materials.
+                            </p>
+                            <ul class="service-features">
+                                <li>Epoxy Coatings</li>
+                                <li>Polished Concrete</li>
+                                <li>Industrial Materials</li>
+                                <li>Quick Installation</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <img
+                                    src="img/service-carpet.jpg"
+                                    alt="Carpet Installation Service"
+                                    class="service-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <h3>Carpet Installation</h3>
+                            <p>
+                                Professional carpet installation with premium
+                                padding and precise fitting for maximum comfort
+                                and longevity.
+                            </p>
+                            <ul class="service-features">
+                                <li>Residential Carpet</li>
+                                <li>Commercial Carpet</li>
+                                <li>Padding Installation</li>
+                                <li>Custom Binding</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <img
+                                    src="img/service-restoration.jpg"
+                                    alt="Floor Restoration Service"
+                                    class="service-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <h3>Floor Restoration</h3>
+                            <p>
+                                Comprehensive restoration services to bring old
+                                floors back to life with professional techniques
+                                and quality materials.
+                            </p>
+                            <ul class="service-features">
+                                <li>Sanding & Refinishing</li>
+                                <li>Stain Removal</li>
+                                <li>Board Replacement</li>
+                                <li>Protective Coatings</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="portfolio" class="portfolio">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Our Portfolio</h2>
+                        <p>
+                            Showcasing our finest flooring installations across
+                            the United States
+                        </p>
+                    </div>
+                    <div
+                        class="portfolio-filter"
+                        role="tablist"
+                        aria-label="Filter projects by category"
+                    >
+                        <button
+                            class="filter-btn active"
+                            data-filter="all"
+                            role="tab"
+                            aria-selected="true"
+                            aria-controls="portfolio-grid"
+                        >
+                            All Projects
+                        </button>
+                        <button
+                            class="filter-btn"
+                            data-filter="residential"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="portfolio-grid"
+                        >
+                            Residential
+                        </button>
+                        <button
+                            class="filter-btn"
+                            data-filter="commercial"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="portfolio-grid"
+                        >
+                            Commercial
+                        </button>
+                        <button
+                            class="filter-btn"
+                            data-filter="luxury"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="portfolio-grid"
+                        >
+                            Luxury
+                        </button>
+                    </div>
+                    <div
+                        class="portfolio-grid"
+                        id="portfolio-grid"
+                        role="tabpanel"
+                    >
+                        <div
+                            class="portfolio-item"
+                            data-category="residential luxury"
+                        >
+                            <div class="portfolio-image">
+                                <img
+                                    src="img/portfolio-living-room.jpg"
+                                    alt="Modern Family Home - Premium oak hardwood with custom staining"
+                                    class="portfolio-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Modern Family Home</h3>
+                                <p>Premium oak hardwood with custom staining</p>
+                                <span class="portfolio-tag">Residential</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-category="commercial">
+                            <div class="portfolio-image">
+                                <img
+                                    src="img/portfolio-office.jpg"
+                                    alt="Corporate Office - Luxury vinyl plank installation"
+                                    class="portfolio-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Corporate Office</h3>
+                                <p>Luxury vinyl plank installation</p>
+                                <span class="portfolio-tag">Commercial</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-category="luxury">
+                            <div class="portfolio-image">
+                                <img
+                                    src="img/portfolio-penthouse.jpg"
+                                    alt="Luxury Penthouse - Italian marble with custom inlays"
+                                    class="portfolio-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Luxury Penthouse</h3>
+                                <p>Italian marble with custom inlays</p>
+                                <span class="portfolio-tag">Luxury</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-category="residential">
+                            <div class="portfolio-image">
+                                <img
+                                    src="img/portfolio-kitchen.jpg"
+                                    alt="Kitchen Renovation - Porcelain tile with heated flooring"
+                                    class="portfolio-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Kitchen Renovation</h3>
+                                <p>Porcelain tile with heated flooring</p>
+                                <span class="portfolio-tag">Residential</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-category="commercial">
+                            <div class="portfolio-image">
+                                <img
+                                    src="img/portfolio-restaurant.jpg"
+                                    alt="Fine Dining Restaurant - Commercial-grade luxury vinyl"
+                                    class="portfolio-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Fine Dining Restaurant</h3>
+                                <p>Commercial-grade luxury vinyl</p>
+                                <span class="portfolio-tag">Commercial</span>
+                            </div>
+                        </div>
+                        <div
+                            class="portfolio-item"
+                            data-category="luxury residential"
+                        >
+                            <div class="portfolio-image">
+                                <img
+                                    src="img/portfolio-master-bedroom.jpg"
+                                    alt="Master Suite - Exotic Brazilian cherry hardwood"
+                                    class="portfolio-img"
+                                    loading="lazy"
+                                />
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Master Suite</h3>
+                                <p>Exotic Brazilian cherry hardwood</p>
+                                <span class="portfolio-tag">Luxury</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="about">
+                <div class="container">
+                    <div class="about-content">
+                        <div class="about-text">
+                            <div class="section-header">
+                                <h2>About FloorCraft Pro</h2>
+                                <p>
+                                    Excellence in flooring installation since
+                                    2003
+                                </p>
+                            </div>
+                            <div class="about-description">
+                                <p>
+                                    With over two decades of experience in the
+                                    flooring industry, FloorCraft Pro has
+                                    established itself as the premier flooring
+                                    installation company across the United
+                                    States. Our commitment to quality
+                                    craftsmanship and customer satisfaction has
+                                    made us the trusted choice for homeowners
+                                    and businesses alike.
+                                </p>
+                                <p>
+                                    We specialize in a comprehensive range of
+                                    flooring solutions, from luxury hardwood and
+                                    tile installations to commercial-grade
+                                    flooring systems. Our team of certified
+                                    professionals brings expertise, attention to
+                                    detail, and a passion for transforming
+                                    spaces through beautiful, durable flooring.
+                                </p>
+                            </div>
+                            <div class="about-stats">
+                                <div class="stat-item">
+                                    <h3>2000+</h3>
+                                    <p>Projects Completed</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>20+</h3>
+                                    <p>Years Experience</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>50+</h3>
+                                    <p>Expert Installers</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>98%</h3>
+                                    <p>Customer Satisfaction</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-image">
+                            <img
+                                src="img/team-professional.jpg"
+                                alt="Our Professional Team - Expert flooring installers"
+                                class="about-img"
+                                loading="lazy"
+                            />
+                        </div>
+                    </div>
+                    <div class="certifications">
+                        <h3>Certifications & Partnerships</h3>
+                        <div class="cert-grid">
+                            <div class="cert-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>NWFA Certified</span>
+                            </div>
+                            <div class="cert-item">
+                                <i class="fas fa-award"></i>
+                                <span>Better Business Bureau A+</span>
+                            </div>
+                            <div class="cert-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Licensed & Insured</span>
+                            </div>
+                            <div class="cert-item">
+                                <i class="fas fa-handshake"></i>
+                                <span>Manufacturer Partnerships</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonials">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>What Our Clients Say</h2>
+                        <p>Trusted by thousands of satisfied customers</p>
+                    </div>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>
+                                    "FloorCraft Pro transformed our entire home
+                                    with beautiful hardwood floors. The
+                                    craftsmanship is exceptional, and the team
+                                    was professional throughout the entire
+                                    process."
+                                </p>
+                                <div class="testimonial-author">
+                                    <img
+                                        src="https://i.pravatar.cc/60?img=1"
+                                        alt="Sarah Johnson"
+                                        class="testimonial-avatar"
+                                    />
+                                    <div class="testimonial-author-info">
+                                        <h4>Sarah Johnson</h4>
+                                        <span>Homeowner, California</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>
+                                    "We needed commercial flooring for our
+                                    office renovation. FloorCraft Pro delivered
+                                    on time, on budget, and exceeded our
+                                    expectations. Highly recommended!"
+                                </p>
+                                <div class="testimonial-author">
+                                    <img
+                                        src="https://i.pravatar.cc/60?img=3"
+                                        alt="Michael Chen"
+                                        class="testimonial-avatar"
+                                    />
+                                    <div class="testimonial-author-info">
+                                        <h4>Michael Chen</h4>
+                                        <span>Business Owner, Texas</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>
+                                    "The luxury vinyl installation in our
+                                    kitchen and bathrooms looks amazing.
+                                    Waterproof, durable, and beautiful - exactly
+                                    what we needed."
+                                </p>
+                                <div class="testimonial-author">
+                                    <img
+                                        src="https://i.pravatar.cc/60?img=5"
+                                        alt="Emily Rodriguez"
+                                        class="testimonial-avatar"
+                                    />
+                                    <div class="testimonial-author-info">
+                                        <h4>Emily Rodriguez</h4>
+                                        <span>Homeowner, Florida</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Get Your Free Quote</h2>
+                        <p>
+                            Ready to transform your space? Contact us today for
+                            a free consultation
+                        </p>
+                    </div>
+                    <div class="contact-content">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Call Us</h3>
+                                    <p>(555) 123-FLOOR</p>
+                                    <p>Mon-Fri: 7AM-6PM</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Email Us</h3>
+                                    <p>info@floorcraftpro.com</p>
+                                    <p>quotes@floorcraftpro.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Service Areas</h3>
+                                    <p>Nationwide Coverage</p>
+                                    <p>Licensed in all 50 states</p>
+                                </div>
+                            </div>
+                        </div>
+                        <form
+                            class="contact-form"
+                            action="https://formspree.io/f/YOUR_FORM_ID"
+                            method="POST"
+                            id="quote-form"
+                        >
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="zip">ZIP Code</label>
+                                <input
+                                    type="text"
+                                    id="zip"
+                                    name="zip"
+                                    placeholder="Enter your ZIP code"
+                                    maxlength="10"
+                                    required
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Needed</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Select a service</option>
+                                    <option value="hardwood">
+                                        Hardwood Flooring
+                                    </option>
+                                    <option value="luxury-vinyl">
+                                        Luxury Vinyl
+                                    </option>
+                                    <option value="tile">Tile & Stone</option>
+                                    <option value="commercial">
+                                        Commercial Flooring
+                                    </option>
+                                    <option value="carpet">
+                                        Carpet Installation
+                                    </option>
+                                    <option value="restoration">
+                                        Floor Restoration
+                                    </option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Project Details</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="4"
+                                    placeholder="Tell us about your project..."
+                                ></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                Get Free Quote
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>FloorCraft Pro</h3>
+                        <p>
+                            Premium flooring solutions with exceptional
+                            craftsmanship. Transforming spaces across America
+                            since 2003.
+                        </p>
+                        <div
+                            class="social-links"
+                            role="list"
+                            aria-label="Social media links"
+                        >
+                            <a href="#" aria-label="Follow us on Facebook"
+                                ><i
+                                    class="fab fa-facebook"
+                                    aria-hidden="true"
+                                ></i
+                            ></a>
+                            <a href="#" aria-label="Follow us on Instagram"
+                                ><i
+                                    class="fab fa-instagram"
+                                    aria-hidden="true"
+                                ></i
+                            ></a>
+                            <a href="#" aria-label="Connect on LinkedIn"
+                                ><i
+                                    class="fab fa-linkedin"
+                                    aria-hidden="true"
+                                ></i
+                            ></a>
+                            <a href="#" aria-label="Subscribe on YouTube"
+                                ><i
+                                    class="fab fa-youtube"
+                                    aria-hidden="true"
+                                ></i
+                            ></a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Hardwood Flooring</a></li>
+                            <li><a href="#services">Luxury Vinyl</a></li>
+                            <li><a href="#services">Tile & Stone</a></li>
+                            <li><a href="#services">Commercial Flooring</a></li>
+                            <li><a href="#services">Carpet Installation</a></li>
+                            <li><a href="#services">Floor Restoration</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Warranty</a></li>
+                            <li><a href="#">Financing</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact Info</h4>
+                        <div class="footer-contact">
+                            <p><i class="fas fa-phone"></i> (555) 123-FLOOR</p>
+                            <p>
+                                <i class="fas fa-envelope"></i>
+                                info@floorcraftpro.com
+                            </p>
+                            <p>
+                                <i class="fas fa-map-marker-alt"></i> Nationwide
+                                Service
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>
+                        &copy; 2024 FloorCraft Pro. All rights reserved. |
+                        Privacy Policy | Terms of Service
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+        <!-- WhatsApp Button -->
+        <a
+            href="https://wa.me/15551235667?text=Hi!%20I%20need%20a%20flooring%20quote."
+            class="whatsapp-float"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contact us on WhatsApp"
+        >
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        </a>
+        <!-- Back to Top -->
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <i class="fas fa-chevron-up" aria-hidden="true"></i>
+        </button>
+        <!-- Lightbox -->
+        <div
+            id="lightbox"
+            class="lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Image viewer"
+        >
+            <button class="lightbox-close" aria-label="Close image viewer">
+                &times;
+            </button>
+            <img
+                class="lightbox-img"
+                id="lightbox-img"
+                src=""
+                alt="Portfolio image enlarged view"
+            />
+        </div>
+    </body>
 </html>
